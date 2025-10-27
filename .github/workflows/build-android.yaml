@@ -70,7 +70,7 @@ jobs:
         working-directory: apps/expo
 
       - name: Upload Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         if: ${{ github.event.inputs.upload_artifact }}
         with:
           name: app-release
